@@ -12,7 +12,7 @@ The portfolio is designed with a modern dark theme and is fully responsive for d
 
 Example:
 
-`https://your-portfolio-url.com`
+(https://akshada-doke.github.io/portfilo/)
 
 ---
 
